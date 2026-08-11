@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width,initial-scale=1">
+        <meta name="description"
+            content="Free CSS clip-path generator with polygon, circle, ellipse and inset shapes.">
+        <title>CSS Clip-Path Generator — Free Online Tool</title>
+        <link rel="stylesheet" href="css/style.css">
+    </head>
+    <body>
+        <header><div class="container nav"><a class="brand"
+                    href="#">CSS<span>Toolkit</span></a><span class="badge">Free
+                    Clip Path Generator</span></div></header>
+
+        <main class="container">
+            <section class="hero">
+                <p class="eyebrow">CSS GENERATOR</p>
+                <h1>Shape your elements.<br><span>With CSS
+                        clip-path.</span></h1>
+                <p>Create custom clipping shapes visually and copy the generated
+                    CSS instantly.</p>
+            </section>
+
+            <section class="tool-card">
+                <div class="toolbar">
+                    <div class="mode-tabs">
+                        <button class="mode active"
+                            data-mode="polygon">Polygon</button>
+                        <button class="mode" data-mode="circle">Circle</button>
+                        <button class="mode"
+                            data-mode="ellipse">Ellipse</button>
+                        <button class="mode" data-mode="inset">Inset</button>
+                    </div>
+                    <div class="actions">
+                        <button id="reset" class="secondary">Reset</button>
+                    </div>
+                </div>
+
+                <div class="workspace">
+                    <div class="preview-wrap">
+                        <div class="preview-stage">
+                            <div id="shape" class="shape">CSS</div>
+                        </div>
+                        <p class="hint" id="hint">Drag the points to create your
+                            custom polygon.</p>
+                    </div>
+
+                    <div class="controls">
+                        <div id="polygonControls">
+                            <div class="control-head"><b>Polygon
+                                    Points</b><button id="addPoint"
+                                    class="small-btn">+ Add Point</button></div>
+                            <div id="points"></div>
+                        </div>
+
+                        <div id="circleControls" class="hidden">
+                            <label>Radius <output
+                                    id="radiusOut">50%</output><input
+                                    id="radius" type="range" min="1" max="100"
+                                    value="50"></label>
+                            <label>Position X <output
+                                    id="cxOut">50%</output><input id="cx"
+                                    type="range" min="0" max="100"
+                                    value="50"></label>
+                            <label>Position Y <output
+                                    id="cyOut">50%</output><input id="cy"
+                                    type="range" min="0" max="100"
+                                    value="50"></label>
+                        </div>
+
+                        <div id="ellipseControls" class="hidden">
+                            <label>Radius X <output
+                                    id="rxOut">50%</output><input id="rx"
+                                    type="range" min="1" max="100"
+                                    value="50"></label>
+                            <label>Radius Y <output
+                                    id="ryOut">50%</output><input id="ry"
+                                    type="range" min="1" max="100"
+                                    value="50"></label>
+                            <label>Position X <output
+                                    id="exOut">50%</output><input id="ex"
+                                    type="range" min="0" max="100"
+                                    value="50"></label>
+                            <label>Position Y <output
+                                    id="eyOut">50%</output><input id="ey"
+                                    type="range" min="0" max="100"
+                                    value="50"></label>
+                        </div>
+
+                        <div id="insetControls" class="hidden">
+                            <label>Top <output id="itOut">10%</output><input
+                                    id="it" type="range" min="0" max="49"
+                                    value="10"></label>
+                            <label>Right <output id="irOut">10%</output><input
+                                    id="ir" type="range" min="0" max="49"
+                                    value="10"></label>
+                            <label>Bottom <output id="ibOut">10%</output><input
+                                    id="ib" type="range" min="0" max="49"
+                                    value="10"></label>
+                            <label>Left <output id="ilOut">10%</output><input
+                                    id="il" type="range" min="0" max="49"
+                                    value="10"></label>
+                            <label>Round corners <output
+                                    id="roundOut">0px</output><input id="round"
+                                    type="range" min="0" max="100"
+                                    value="0"></label>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="code-box">
+                    <div class="code-head"><b>Generated CSS</b><button id="copy"
+                            class="copy">Copy CSS</button></div>
+                    <pre id="code"></pre>
+                </div>
+            </section>
+
+            <section class="presets">
+                <h2>Quick presets</h2>
+                <div class="preset-grid">
+                    <button data-preset="triangle">Triangle</button>
+                    <button data-preset="diamond">Diamond</button>
+                    <button data-preset="hexagon">Hexagon</button>
+                    <button data-preset="arrow">Arrow</button>
+                    <button data-preset="blob">Blob</button>
+                    <button data-preset="chevron">Chevron</button>
+                </div>
+            </section>
+
+            <section class="info">
+                <article><b>Live editing</b><span>Drag polygon points or adjust
+                        controls and see the result
+                        immediately.</span></article>
+                <article><b>Clean CSS</b><span>Copy a production-ready clip-path
+                        declaration with one click.</span></article>
+                <article><b>No dependencies</b><span>Everything runs directly in
+                        your browser. Just Copy and Paste it to your
+                        project</span></article>
+            </section>
+        </main>
+        <footer>CSS Toolkit · Clip-Path Generator</footer>
+        <script src="js/script.js"></script>
+    </body>
+</html>
